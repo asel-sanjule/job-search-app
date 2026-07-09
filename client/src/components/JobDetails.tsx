@@ -129,7 +129,7 @@ export function JobDetails({ job, isSaved, onToggleSave, onBack }: Props) {
           Apply on original posting →
         </a>
 
-        {job.benefits.length > 0 && (
+        {(job.benefits?.length ?? 0) > 0 && (
           <div className="mt-8">
             <h2 className="font-mono text-xs uppercase tracking-widest text-muted">Benefits</h2>
             <div className="mt-2 flex flex-wrap gap-2">
