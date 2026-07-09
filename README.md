@@ -2,7 +2,7 @@
 
 A full-stack job search tool built on the [JSearch API](https://www.openwebninja.com/api/jsearch/docs). Search by title, location, and country, filter by date posted and employment type, open a job's full details in-app, and star the ones you care about — saved to your own MongoDB Atlas database.
 
-**Try it:** clone this repo and run it locally (see [Local Setup](#local-setup) below), or use the hosted version at **[your-app.vercel.app](https://your-app.vercel.app)**.
+**Try it:** clone this repo and run it locally (see [Local Setup](#local-setup) below), or use the hosted version at **[job-search.vercel.app](https://job-search-app-psi-three.vercel.app/)**.
 
 ## Features
 
@@ -134,4 +134,8 @@ All endpoints are served from the backend at `/api`.
 
 ## License
 
-MIT — or update this section to match your preference.
+MIT © 2026 Asel Sanjula
+ 
+This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details. In short: anyone can use, copy, modify, and distribute this code, including commercially, as long as the original copyright notice is kept.
+ 
+Note that this license covers the code in this repository only. It does not grant any rights to the [JSearch API](https://www.openwebninja.com/api/jsearch/docs) — anyone running this project needs their own OpenWeb Ninja API key and is bound by OpenWeb Ninja's own terms of service.
